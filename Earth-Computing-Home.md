@@ -2,6 +2,8 @@
 
 [Test Git File](https://github.com/dwmease/earth-test/blob/master/Business-Brief-Capex.pdf)
 
+![Earth Computing](https://github.com/dwmease/earth-test/blob/master/EarthLogo.png)
+
 # Stop fighting the network: — unify routing and compute. 
 
 The rationale for todays networks follows an old familiar logic, but we failed to notice that their original premises have declined in relevance as technology, workloads and threats have evolved. The opportunity is ripe: by changing only the connection topology and the lowest level software that puts packets on the wire, we can introduce simple-but-foundational robustness, privacy, security and availability capabilities to enable next generation datacenters.
