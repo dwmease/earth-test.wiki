@@ -1,7 +1,3 @@
-[Test Dropbox File](https://www.dropbox.com/s/ygxyvjhbvd9nbxy/Simplifying%20the%20Datacenter%20Fabric.key?dl=0)
-
-[Test Git File](https://github.com/dwmease/earth-test/blob/master/Business-Brief-Capex.pdf)
-
 ![Earth Computing](https://github.com/dwmease/earth-test/blob/master/EarthLogo.png)
 
 # Stop fighting the network: — unify routing and compute. 
