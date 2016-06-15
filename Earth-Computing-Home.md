@@ -1,5 +1,6 @@
 [Test Dropbox File](https://www.dropbox.com/s/ygxyvjhbvd9nbxy/Simplifying%20the%20Datacenter%20Fabric.key?dl=0)
-[Test Git File](earth-test/README.md)
+
+[Test Git File](earth-test/Business-Brief-Capex.pdf)
 
 # Stop fighting the network: — unify routing and compute. 
 
