@@ -10,3 +10,4 @@
 
 ## Related White Papers
 
+[Harizopoulos et al. - 2008 - OLTP through the looking glass, and what we found](https://github.com/dwmease/earth-test/blob/master/Harizopoulos%20et%20al.%20-%202008%20-%20OLTP%20through%20the%20looking%20glass%2C%20and%20what%20we%20found%20.pdf)
